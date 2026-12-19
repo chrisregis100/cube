@@ -1,10 +1,10 @@
 {
-  "name": "cube",
+  "name": "cube-factory",
   "version": "0.1.0",
   "description": "Cube installs specialist agents, gated workflows, and TypeScript rules into any TypeScript repository.",
   "type": "module",
   "bin": {
-    "cube": "./dist/cli.js"
+    "cube": "dist/cli.js"
   },
   "files": [
     "dist",
@@ -14,7 +14,19 @@
     "node": ">=20"
   },
   "packageManager": "pnpm@10.33.4",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chrisregis100/cube.git"
+  },
+  "homepage": "https://github.com/chrisregis100/cube#readme",
+  "bugs": {
+    "url": "https://github.com/chrisregis100/cube/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
+    "prepublishOnly": "pnpm build",
     "build": "tsup",
     "typecheck": "tsc --noEmit",
     "lint": "eslint .",

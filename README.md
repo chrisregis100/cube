@@ -21,7 +21,20 @@ A new application follows this path:
 
 ## Install and run
 
-Cube requires Node.js 20 or newer.
+Cube requires Node.js 20 or newer. The npm package is `cube-factory`. The command it installs is `cube`.
+
+```bash
+npx cube-factory init
+```
+
+Or install it once:
+
+```bash
+npm install -g cube-factory
+cube init
+```
+
+To run Cube from this repository:
 
 ```bash
 pnpm install
@@ -55,7 +68,7 @@ cube doctor
 
 `doctor` checks that the install is complete and that `tsconfig.json` enables `strict`, `noUncheckedIndexedAccess`, `exactOptionalPropertyTypes`, `noImplicitOverride`, and `noFallthroughCasesInSwitch`.
 
-Publishing to npm is not part of this repository. The unscoped name `cube` is already used by another package. A later release would use a scope you own, such as `@your-scope/cube`. The command stays `cube`.
+The unscoped npm name `cube` belongs to another package, so Cube is published as `cube-factory`. After install, the command is still `cube`.
 
 ## Where the files go
 
